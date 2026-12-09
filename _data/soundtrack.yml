@@ -12,3 +12,10 @@
   src: /assets/audio/ch1-bridge-to-the-afterlife-remix.mp3
   cover: /assets/img/cover-ch1-remix.jpg
   duration: "3:35"
+
+- title: Sea in a Palm
+  title_cn: 掌中海
+  chapter: Chapter 2 · Main theme
+  src: /assets/audio/ch2-sea-in-a-palm.mp3
+  cover: /assets/img/cover-ch2-theme.jpg
+  duration: "3:18"
