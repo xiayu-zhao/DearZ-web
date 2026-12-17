@@ -1,7 +1,10 @@
 # Dear Z. — website
 
 Source for the *Dear Z.* game website, built with [Jekyll](https://jekyllrb.com/) and hosted on GitHub Pages.
-Every push to `main` rebuilds the site automatically (takes ~1 minute).
+The site is edited in the `DearZ-web/` folder of the main *Dear Z.* project repo. Every push to `main` there
+copies that folder to the public `DearZ-web` repo, and GitHub Pages rebuilds the site (takes a few minutes).
+
+**Don't edit the public `DearZ-web` repo directly:** the next publish overwrites it.
 
 Live: https://xiayu-zhao.github.io/DearZ-web/
 
