@@ -82,6 +82,15 @@
   status: done
   log: /devlog/2026/10/02/chapter-7-rebirth-in-the-afterlife/
 
+- name: First demo design
+  area: Design
+  status: done
+  log: /devlog/2026/12/17/a-new-way-in/
+
+- name: Prologue art — the digital mortician
+  area: Art & Audio
+  status: planned
+
 - name: Chapter 1 art direction & music
   area: Art & Audio
   status: doing
@@ -91,11 +100,19 @@
   area: Narrative
   status: doing
 
-- name: Respawn & checkpoints ("BornPoint")
+- name: Saving & checkpoints
   area: Systems
-  status: planned
+  status: doing
 
 - name: Scene transitions & level loading
+  area: Systems
+  status: doing
+
+- name: Silk thread & Night of the Hands
+  area: Player
+  status: planned
+
+- name: Lending a companion & souvenirs
   area: Systems
   status: planned
 
@@ -111,6 +128,6 @@
   area: Systems
   status: planned
 
-- name: Chapter 1 vertical slice
+- name: Chapter 3 browser demo
   area: Milestone
   status: planned

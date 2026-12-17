@@ -6,14 +6,15 @@
 
 - num: "0"
   label: Prologue
-  title: The Clinic
-  title_cn: 诊疗室
+  title: The Digital Mortician
+  title_cn: 入殓师
   stage: ""
   playtime: ""
   hook: >-
-    Z is gone. The one person they trusted most — their therapist — offers you a way in:
-    a guided hypnosis into a world Z built for the people they loved.
-  status: ["Script draft"]
+    Someone has to close what Z left behind. Before they do, they set a few of Z's
+    belongings on the desk, and offer you one walk through a world that is still running.
+  # TO BE REPLACED: add `art` and `art_full` here once the prologue art exists.
+  status: ["Rewriting"]
 
 - num: "1"
   label: Chapter 1
@@ -48,11 +49,11 @@
   stage: "Adolescence · 12–18"
   playtime: "~30 min"
   hook: >-
-    A traveller in a white robe, a city of white domes on a cliff, cocoons along the roadside —
-    and the long, uncertain work of becoming.
+    Everyone else here was born able to fly. You and a traveller in a borrowed robe were not.
+    Spin a cocoon, and get through a night of hands that believe they are helping.
   art: /assets/img/ch3-silkworm-in-a-bottle-960.jpg
   art_full: /assets/img/ch3-silkworm-in-a-bottle.jpg
-  status: ["Concept art", "Script draft"]
+  status: ["First demo", "Concept art", "Script draft"]
 
 - num: "4"
   label: Chapter 4

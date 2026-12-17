@@ -32,18 +32,19 @@ body_class: home
   <div class="wrap">
     <header class="section-head">
       <p class="eyebrow">The world</p>
-      <h2>A storybook, shattered.</h2>
+      <h2>A world still running.</h2>
     </header>
 
     <div class="world-grid">
       <div class="world-text prose">
-        <p class="lede">Z is gone. All that's left is the world they made — a storybook broken apart by some unknown force, reachable only through a therapist's hypnosis, and never quite stable.</p>
-        <p>Most of the time it is a stunning, fragile fairyland: seas and deserts, forests and ancient dwellings, painted in muted ink tones. People there collect <strong>memory debris</strong> like treasure — for its hidden power, and for the secrets it keeps.</p>
-        <p>But through the cracks, things get in. To go deeper you'll have to walk the stages of a life that isn't yours, gather what Z left behind, and help the people you meet along the way — while trying to understand, at last, the friend you thought you knew.</p>
+        <p class="lede">Z is gone, but Z's world never stopped. A digital mortician, whose job is to close what people leave behind online, lets you walk through it before it's shut down.</p>
+        <p>It is a stunning, fragile place: seas and deserts, forests and ancient dwellings, painted in muted ink tones. The people who live there collect <strong>memory debris</strong> like treasure. Many of them have always lived at the edge of somewhere, because of their gender, their body, their species, or how little they have.</p>
+        <p>Some are still waiting for Z. Others have grown certain they know who Z was, and want everyone to fit. You can't fight your way past a misunderstanding. You'll have to walk the stages of a life that isn't yours, give back the memories people are missing, and try to understand, at last, the friend you thought you knew.</p>
       </div>
       <dl class="facts">
         <div><dt>Genre</dt><dd>2.5D narrative puzzle-platformer</dd></div>
         <div><dt>Engine</dt><dd>Unity 6</dd></div>
+        <div><dt>First demo</dt><dd>Chapter 3, in a desktop browser <span class="muted">(in development)</span></dd></div>
         <div><dt>Platform</dt><dd>PC <span class="muted">(planned)</span></dd></div>
         <div><dt>Length</dt><dd>~3–4 hours <span class="muted">(target)</span></dd></div>
         <div><dt>Status</dt><dd><span class="dot dot-doing"></span> Early prototype</dd></div>
@@ -62,7 +63,7 @@ body_class: home
           <svg viewBox="0 0 40 40"><circle cx="12" cy="14" r="3"/><circle cx="26" cy="10" r="2"/><circle cx="20" cy="24" r="4"/><circle cx="31" cy="27" r="2.5"/><circle cx="9" cy="30" r="1.8"/></svg>
         </span>
         <h3>Memory Debris</h3>
-        <p>Scattered through every level like glowing drops of pigment. Collect it to heal, to power up, to trade — and, if you're lucky, to unlock something more.</p>
+        <p>Scattered through every level like glowing drops of pigment. Collect it to heal, to trade, and to give back the memory that someone has lost.</p>
       </article>
       <article class="pillar">
         <span class="pillar-icon" aria-hidden="true">
@@ -76,14 +77,14 @@ body_class: home
           <svg viewBox="0 0 40 40"><circle cx="15" cy="20" r="8" class="fill-pink"/><circle cx="25" cy="20" r="8" class="fill-blue"/></svg>
         </span>
         <h3>Body &amp; Mind</h3>
-        <p>Two kinds of health to protect: <span class="hl-pink">Physical</span> and <span class="hl-blue">Mental</span>. Enemies, and the world itself, can wear down either one.</p>
+        <p>Two kinds of health to protect: <span class="hl-pink">Physical</span> and <span class="hl-blue">Mental</span>. Other people's certainty, and the world itself, can wear down either one.</p>
       </article>
       <article class="pillar">
         <span class="pillar-icon" aria-hidden="true">
           <svg viewBox="0 0 40 40"><path d="M8 10h24v20H8z"/><path d="M8 10c-3 0-3 20 0 20M32 10c3 0 3 20 0 20"/><rect x="24" y="22" width="5" height="5" class="fill-red"/></svg>
         </span>
         <h3>The Life Scroll</h3>
-        <p>Each chapter is a stage of a life. What you find is stamped onto a scroll as seals — and the scroll you carry decides which of three endings you reach.</p>
+        <p>Each chapter is a stage of a life. What you find is stamped onto a scroll as seals — and the scroll you carry decides how the journey ends.</p>
       </article>
     </div>
 
@@ -96,6 +97,30 @@ body_class: home
         <li><strong>Ori and the Blind Forest</strong><span>a small figure in a vast world</span></li>
         <li><strong>A Quiet Place</strong><span>sound as tension and mechanic</span></li>
       </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TOGETHER ============ -->
+<section id="together" class="section section-tight">
+  <div class="wrap">
+    <header class="section-head">
+      <p class="eyebrow">Together, apart</p>
+      <h2>I thought of you while you were away.</h2>
+    </header>
+
+    <div class="world-grid">
+      <div class="world-text prose">
+        <p class="lede">You don't have to be online at the same time to keep a friend company.</p>
+        <p>Leave your cat with a friend before you log off, and it will walk beside them while you're gone. It finds hidden spots, warns them when the hands are close, and is never fooled by a trick staircase.</p>
+        <p>When you come back, your cat is home again, with a <strong>souvenir</strong> your friend chose for you and a note about where they found it. Nothing you lend can be hurt, spent or lost.</p>
+        <p class="muted">Planned for the first demo.</p>
+      </div>
+      <!-- TO BE REPLACED: companion art. Swap this block for an <img> once it exists. -->
+      <div class="g-item g-ph">
+        <span class="ph-glyph" lang="zh-CN" aria-hidden="true">同行</span>
+        <span class="g-cap"><strong>The Borrowed Cat</strong><span>To be replaced</span></span>
+      </div>
     </div>
   </div>
 </section>
@@ -127,7 +152,7 @@ body_class: home
         {%- else -%}
           <div class="chapter-ph" aria-hidden="true">
             <span class="ph-glyph" lang="zh-CN">{{ ch.title_cn }}</span>
-            <span class="ph-note">Concept art in progress</span>
+            <span class="ph-note">To be replaced</span>
           </div>
         {%- endif -%}
       </div>
@@ -159,7 +184,7 @@ body_class: home
         {%- if item.placeholder -%}
           <div class="g-item g-ph">
             <span class="ph-glyph" lang="zh-CN">{{ item.title_cn }}</span>
-            <span class="g-cap"><strong>{{ item.title }}</strong><span>In progress</span></span>
+            <span class="g-cap"><strong>{{ item.title }}</strong><span>To be replaced</span></span>
           </div>
         {%- else -%}
           <a class="g-item" href="{{ item.src | relative_url }}" data-lightbox data-caption="{{ item.title | escape }} · {{ item.title_cn }} — {{ item.caption | escape }}">

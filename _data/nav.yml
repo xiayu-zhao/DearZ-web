@@ -1,6 +1,8 @@
 # Top navigation. `url` is relative to the site root.
 - title: World
   url: /#world
+- title: Together
+  url: /#together
 - title: Chapters
   url: /#chapters
 - title: Gallery

@@ -1,6 +1,6 @@
 # Gallery tiles, shown in this order (two equal 16:9 tiles per row on desktop).
 # To add art: drop a full-size image (~1600–2000px wide JPG) and a ~960px thumbnail into /assets/img,
-# then add an entry here. Entries with `placeholder: true` show as "in progress" tiles —
+# then add an entry here. Entries with `placeholder: true` show as "to be replaced" tiles —
 # replace them as real art arrives. Keep an even number of tiles so the last row is full.
 
 - title: Bridge to the Afterlife
@@ -50,3 +50,12 @@
   caption: Early mood concept — a temple terrace at dusk and a lantern holding a fragment of memory.
   src: /assets/img/concept-temple-lantern.jpg
   thumb: /assets/img/concept-temple-lantern-960.jpg
+
+# TO BE REPLACED: swap each of these two for real art (add src, thumb and caption, remove placeholder).
+- title: The Digital Mortician
+  title_cn: 入殓师
+  placeholder: true
+
+- title: Night of the Hands
+  title_cn: 茧中夜
+  placeholder: true
